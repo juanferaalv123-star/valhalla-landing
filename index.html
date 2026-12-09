@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -13,19 +12,18 @@
 
 </head>
 
-<body class="bg-[#0D121C] text-white font-var(--semi-bold)">
+<body class="bg-[#0D121C] text-white font-var(--semi-bold) overflow-x-hidden">
 
     <!-- 1. ENCABEZADO -->
-   
-<header id="home" class="w-full px-8 py-6">
+<header id="home" class="w-full px-4 sm:px-8 py-6">
 
-    <div class="flex items-center justify-between">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0">
 
         <!-- Logo a la izquierda -->
         <a href="#home" class="flex items-center gap-3 text-2xl font-bold">
 
             <img
-                class="w-20"
+                class="w-14 md:w-20"
                 src="assets/Img/Logo.png"
                 alt="Logo de Valhalla"
             >
@@ -35,7 +33,7 @@
         <!-- Navegación-->
         <nav>
 
-            <ul class="flex items-center gap-8 text-white">
+            <ul class="flex flex-wrap justify-center items-center gap-x-5 gap-y-2 md:gap-8 text-white text-sm md:text-base">
 
                 <li><a href="#home" class="hover:text-[#D6F98A]">Inicio</a></li>
                 <li><a href="#about" class="hover:text-[#D6F98A]">Nosotros</a></li>
@@ -55,9 +53,9 @@
     <!-- 2. HERO / PORTADA -->
     <main>
 
-        <section id="hero" class="px-8 py-28">
+        <section id="hero" class="px-4 sm:px-8 py-16 md:py-28">
 
-            <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-8 text-center">
+            <h1 class="text-3xl sm:text-5xl md:text-7xl font-bold leading-tight mb-8 text-center">
                 <span class="block">
                             Soluciones inteligentes para hacer crecer
                 </span>
@@ -66,7 +64,7 @@
                 </span>
             </h1>
 
-            <p class="text-[#8A93A6] text-lg max-w-3xl mx-auto mb-10">
+            <p class="text-[#8A93A6] text-base md:text-lg max-w-3xl mx-auto mb-10">
                 Auditamos tu código, detectamos riesgos antes de que lleguen
                 a producción y te ayudamos a lanzar software confiable.
             </p>
@@ -78,10 +76,10 @@
                     type="email"
                     placeholder="Ingresa tu correo electrónico"
                     required
-                    class="flex-1 px-5 py-4 rounded-lg bg-tarjeta border border-[#D6F98A] outline-none focus:border-acento text-white"
+                    class="w-full min-w-0 flex-1 px-5 py-4 rounded-lg bg-tarjeta border border-[#D6F98A] outline-none focus:border-acento text-white"
                 >
 
-                <button type="submit" class="bg-[#D6F98A] text-[#0D121C] font-bold px-4 py-2 rounded-lg hover:bg-[#8A93A6]">
+                <button type="submit" class="w-full sm:w-auto bg-[#D6F98A] text-[#0D121C] font-bold px-4 py-2 rounded-lg hover:bg-[#8A93A6]">
                     Suscribirme
                 </button>
 
@@ -91,9 +89,9 @@
 
 
         <!-- 3. NOSOTROS -->
-        <section id="about" class="px-8 py-24">
+        <section id="about" class="px-4 sm:px-8 py-12 md:py-24">
 
-                    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+                    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-16 items-center">
 
                         <!-- Columna 1: todo el texto junto -->
                         <div>
@@ -101,7 +99,7 @@
                             Nosotros
                         </span>
 
-                        <h2 class="text-4xl font-bold mt-4 mb-6">
+                        <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-6">
                             El mejor lugar para auditar tu software
                         </h2>
 
@@ -122,7 +120,7 @@
                         <img
                         src="assets/Img/programador.png"
                         alt="Persona programando"
-                        class="w-full h-[400px] object-cover rounded-2xl">
+                        class="w-full h-64 md:h-[400px] object-cover rounded-2xl">
 
                     </div>
 
@@ -130,9 +128,9 @@
 
         
 <!-- 4. CÓMO FUNCIONA -->
-<section id="services" class="px-8 py-24">
+<section id="services" class="px-4 sm:px-8 py-12 md:py-24">
 
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-center">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-8 md:gap-16 items-center">
 
         <!-- Título y descripción -->
         <div class="w-full md:w-1/2">
@@ -141,7 +139,7 @@
                 Cómo funciona
             </span>
 
-            <h2 class="text-4xl font-bold mt-4 mb-6">
+            <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-6">
                 Acompañamos a equipos en toda Latinoamérica
             </h2>
 
@@ -232,15 +230,15 @@
 
 
 
-                <section id="faq" class="px-8 py-24 bg-oscuro">
-            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-start">
+                <section id="faq" class="px-4 sm:px-8 py-12 md:py-24 bg-oscuro">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-16 items-start">
 
                 <!-- Preguntas (acordeón sin JS) -->
                 <div class="border-t border-gray-700">
                 <details class="group border-b border-gray-700 py-5">
-                    <summary class="flex justify-between items-center cursor-pointer list-none">
+                    <summary class="flex justify-between items-center gap-4 cursor-pointer list-none">
                     <span>¿Cómo me registro en el servicio?</span>
-                    <span class="w-5 h-5 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
+                    <span class="w-5 h-5 shrink-0 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
                     </summary>
                     <p class="text-gray-400 mt-4">
                     Déjanos tu correo y un asesor te contactará en menos de 24 horas.
@@ -248,9 +246,9 @@
                 </details>
 
                 <details class="group border-b border-gray-700 py-5">
-                    <summary class="flex justify-between items-center cursor-pointer list-none">
+                    <summary class="flex justify-between items-center gap-4 cursor-pointer list-none">
                     <span>¿Qué debo preparar antes de empezar?</span>
-                    <span class="w-5 h-5 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
+                    <span class="w-5 h-5 shrink-0 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
                     </summary>
                     <p class="text-gray-400 mt-4">
                     Acceso de lectura a tu repositorio y una breve descripción de tu producto.
@@ -258,9 +256,9 @@
                 </details>
 
                 <details class="group border-b border-gray-700 py-5">
-                    <summary class="flex justify-between items-center cursor-pointer list-none">
+                    <summary class="flex justify-between items-center gap-4 cursor-pointer list-none">
                     <span>¿Mi empresa necesita un equipo técnico propio?</span>
-                    <span class="w-5 h-5 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
+                    <span class="w-5 h-5 shrink-0 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
                     </summary>
                     <p class="text-gray-400 mt-4">
                     No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.
@@ -270,16 +268,16 @@
 
                 <!-- Boletín -->
                 <div>
-                <h2 class="text-3xl font-bold mb-4">¿Cómo podemos ayudarte?</h2>
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">¿Cómo podemos ayudarte?</h2>
                 <p class="text-gray-400 mb-8">
                     Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
                 </p>
 
-                <form class="flex items-center border border-[#D6F98A] rounded-full p-1 max-w-md">
+                <form class="flex items-center border border-[#D6F98A] rounded-full p-1 w-full max-w-md">
                     <input type="email" placeholder="tu@correo.com" required
-                    class="flex-1 bg-transparent px-5 py-2 outline-none text-white placeholder-gray-500">
+                    class="min-w-0 flex-1 bg-transparent px-3 sm:px-5 py-2 outline-none text-white placeholder-gray-500">
                     <button type="submit"
-                    class="bg-[#D6F98A] text-[#0D121C] border border-[#D6F98A] font-bold px-6 py-2 rounded-full hover:opacity-90 transition">
+                    class="shrink-0 bg-[#D6F98A] text-[#0D121C] border border-[#D6F98A] font-bold px-4 sm:px-6 py-2 rounded-full hover:opacity-90 transition">
                     Suscribirme
                     </button>
                 </form>
@@ -289,15 +287,15 @@
         </section>
 
 
-                    <section id="testimonials" class="px-8 py-24 bg-oscuro">
+                    <section id="testimonials" class="px-4 sm:px-8 py-12 md:py-24 bg-oscuro">
                 <div class="max-w-7xl mx-auto">
 
-                    <div class="flex justify-between items-end mb-12">
+                    <div class="flex flex-col md:flex-row md:justify-between items-start md:items-end gap-6 mb-8 md:mb-12">
                     <div>
                         <span class="inline-block text-[#D6F98A] text-xs bg-[#0D121C] px-3 py-1 rounded-full mb-3">
                         Testimonios
                         </span>
-                        <h2 class="text-4xl font-bold">Lo que dicen nuestros clientes</h2>
+                        <h2 class="text-3xl md:text-4xl font-bold">Lo que dicen nuestros clientes</h2>
                     </div>
 
                     <div class="hidden md:flex gap-3">
@@ -308,10 +306,10 @@
                     </div>
                     </div>
 
-                    <div class="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4">
+                    <div class="flex gap-4 md:gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4">
 
                     <article id="testimonial-1"
-                        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-[#D6F98A] text-[#0D121C] p-8 rounded-3xl">
+                        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-[#D6F98A] text-[#0D121C] p-6 md:p-8 rounded-3xl">
                         <div class="flex items-center gap-4 mb-5">
                                     <img
                                     src="assets/Icons/amelia.jpg"
@@ -320,12 +318,14 @@
 
                                     <div>
                         <h3 class="font-bold text-lg">Amelia Ortiz</h3>
-                        <p class="text-sm mb-4">Gerente general</p>
+                        <p class="text-sm">Gerente general</p>
+                                    </div>
+                        </div>
                         <p>"Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."</p>
                     </article>
 
                     <article id="testimonial-2"
-                        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-[#0D121C] text-[#D6F98A] p-8 rounded-3xl">
+                        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-[#0D121C] text-[#D6F98A] p-6 md:p-8 rounded-3xl">
                         <div class="flex items-center gap-4 mb-5">
                                     <img
                                     src="assets/Icons/jacobo.jpg"
@@ -334,12 +334,14 @@
 
                                     <div>
                         <h3 class="font-bold text-lg">Jacobo Restrepo</h3>
-                        <p class="text-sm mb-4">CTO</p>
+                        <p class="text-sm">CTO</p>
+                                    </div>
+                        </div>
                         <p>"Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."</p>
                     </article>
 
                     <article id="testimonial-3"
-                        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-[#D6F98A] text-[#0D121C] p-8 rounded-3xl">
+                        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-[#D6F98A] text-[#0D121C] p-6 md:p-8 rounded-3xl">
 
                         <div class="flex items-center gap-4 mb-5">
                                     <img
@@ -348,9 +350,10 @@
                                     class="w-14 h-14 rounded-full object-cover shrink-0">
 
                                     <div>
-                                                       
                         <h3 class="font-bold text-lg">Mariana Quintero</h3>
-                        <p class="text-sm mb-4">Líder de producto</p>
+                        <p class="text-sm">Líder de producto</p>
+                                    </div>
+                        </div>
                         <p>"Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."</p>
                     </article>
 
@@ -360,17 +363,17 @@
 
 
     <!-- 7. PIE DE PÁGINA -->
-    <footer class="px-8 py-10">
+    <footer class="px-4 sm:px-8 py-10">
 
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row
-                    justify-between items-center gap-6">
+                    justify-between items-center gap-6 text-center md:text-left">
 
             <p class="text-gray-400 text-sm">
                 © 2026 Valhalla. Todos los derechos reservados.
             </p>
 
             <nav>
-                <ul class="flex flex-wrap justify-center gap-6 text-gray-400 text-sm">
+                <ul class="flex flex-wrap justify-center gap-4 sm:gap-6 text-gray-400 text-sm">
 
                     <li>
                         <a href="#about" class="hover:text-acento">
