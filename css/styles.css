@@ -9,4 +9,12 @@ root {
 --color-on-accent: #0D121C; /*Texto sobre fondo lima*/
 --color-error: #FF6B6B; /*Campo de correo inválido*/
 
+
+font-family: 'Inter', sans-serif;
+
+--regular: 400;
+--medium: 500;
+--semi-bold: 600;
+--bold: 700;
+
 }

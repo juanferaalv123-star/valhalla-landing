@@ -1,0 +1,2 @@
+Le pedi a chatgtp que me diera la base del codigo segun el contexto que se nos da en la prueba y poder realizarlo por mi cuenta ademas de eso 
+le pregunte tambien que framework me recomendaria utilizar para este trabajo
