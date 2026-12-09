@@ -1,0 +1,12 @@
+root {
+
+--color-bg: #0D121C; /*Fondo general*/
+--color-surface: #1C2333; /*Tarjetas de testimonios*/
+--color-footer: #1E293B; /*Pie de página*/
+--color-accent: #D6F98A; /*Botones, íconos, etiquetas, título destacado*/
+--color-text: #FFFFFF; /*Títulos y texto principal*/
+--color-muted: #8A93A6; /*Párrafos secundarios*/
+--color-on-accent: #0D121C; /*Texto sobre fondo lima*/
+--color-error: #FF6B6B; /*Campo de correo inválido*/
+
+}
