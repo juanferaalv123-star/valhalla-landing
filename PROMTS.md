@@ -354,3 +354,33 @@ En este caso recurrimos a la IA para crear logo de la empresa ficticia en base a
 assets/Img/Logo.png <-- En esta carpeta esta el logo creado 
 
 
+tambien se le pidio ayuda a la IA para la correcion y ejemplos en algunas situaciones pues a veces se intenta de todo pero uno no puede llegar a la solucion
+del problema del codigo
+
+
+
+
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+
+        <!-- Texto a la izquierda -->
+        <div class="w-full md:w-1/2">
+            <h2>El mejor lugar para auditar tu software</h2>
+            <p>Descripción de Valhalla...</p>
+            <a href="#services">Conoce más →</a>
+        </div>
+
+        <!-- Imagen a la derecha -->
+        <div class="w-full md:w-1/2">
+            <img
+                src="assets/Img/programador.png"
+                alt="Persona programando"
+                class="w-full h-[400px] object-cover rounded-2xl"
+            >
+        </div>
+
+    </div>
+
+correcion en la imagen que no se movia hacia la derecha
+
+
+
