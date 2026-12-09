@@ -349,4 +349,8 @@ Base entregada por la IA
 
     </footer>
 
+En este caso recurrimos a la IA para crear logo de la empresa ficticia en base a de que es la empresa y cual es su tipo de negocio y a los colores que se utilizaron en la pagina para crear un logo que combine con la pagina y aparte de eso caracteristicas especiales para el logo como que se vea en 3D
+
+assets/Img/Logo.png <-- En esta carpeta esta el logo creado 
+
 
