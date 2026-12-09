@@ -358,7 +358,7 @@ tambien se le pidio ayuda a la IA para la correcion y ejemplos en algunas situac
 del problema del codigo
 
 
-
+correcion sugerida por la IA en la imagen que no se movia hacia la derecha 
 
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
 
@@ -380,7 +380,141 @@ del problema del codigo
 
     </div>
 
-correcion en la imagen que no se movia hacia la derecha
+
+
+correcion sugerida por la IA en el fab y tarjetas
+
+
+    <!-- Preguntas -->
+    <div class="border-t border-gray-700">
+      <details class="group border-b border-gray-700 py-5">
+        <summary class="flex justify-between items-center cursor-pointer list-none">
+          <span>¿Cómo me registro en el servicio?</span>
+          <span class="w-5 h-5 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
+        </summary>
+        <p class="text-gray-400 mt-4">
+          Déjanos tu correo y un asesor te contactará en menos de 24 horas.
+        </p>
+      </details>
+
+      <details class="group border-b border-gray-700 py-5">
+        <summary class="flex justify-between items-center cursor-pointer list-none">
+          <span>¿Qué debo preparar antes de empezar?</span>
+          <span class="w-5 h-5 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
+        </summary>
+        <p class="text-gray-400 mt-4">
+          Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+        </p>
+      </details>
+
+      <details class="group border-b border-gray-700 py-5">
+        <summary class="flex justify-between items-center cursor-pointer list-none">
+          <span>¿Mi empresa necesita un equipo técnico propio?</span>
+          <span class="w-5 h-5 rounded-full bg-acento text-oscuro flex items-center justify-center text-sm font-bold group-open:rotate-45 transition">+</span>
+        </summary>
+        <p class="text-gray-400 mt-4">
+          No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.
+        </p>
+      </details>
+    </div>
+
+    <!-- Boletín -->
+    <div>
+      <h2 class="text-3xl font-bold mb-4">¿Cómo podemos ayudarte?</h2>
+      <p class="text-gray-400 mb-8">
+        Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
+      </p>
+
+      <form class="flex items-center border border-acento rounded-full p-1 max-w-md">
+        <input type="email" placeholder="tu@correo.com" required
+          class="flex-1 bg-transparent px-5 py-2 outline-none text-white placeholder-gray-500">
+        <button type="submit"
+          class="bg-acento text-oscuro font-bold px-6 py-2 rounded-full hover:opacity-90">
+          Suscribirme
+        </button>
+      </form>
+    </div>
+
+Tarjetas 
+
+
+    <div class="flex justify-between items-end mb-12">
+      <div>
+        <span class="inline-block text-acento text-xs bg-tarjeta px-3 py-1 rounded-full mb-3">
+          Testimonios
+        </span>
+        <h2 class="text-4xl font-bold">Lo que dicen nuestros clientes</h2>
+      </div>
+
+      <div class="hidden md:flex gap-3">
+        <a href="#testimonial-1" aria-label="Anterior"
+           class="w-12 h-12 rounded-full bg-tarjeta flex items-center justify-center text-gray-400">←</a>
+        <a href="#testimonial-3" aria-label="Siguiente"
+           class="w-12 h-12 rounded-full bg-acento text-oscuro flex items-center justify-center">→</a>
+      </div>
+    </div>
+
+    <div class="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4">
+
+      <article id="testimonial-1"
+        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-acento text-oscuro p-8 rounded-3xl">
+        <h3 class="font-bold text-lg">Amelia Ortiz</h3>
+        <p class="text-sm mb-4">Gerente general</p>
+        <p>"Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."</p>
+      </article>
+
+      <article id="testimonial-2"
+        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-tarjeta text-gray-300 p-8 rounded-3xl">
+        <h3 class="font-bold text-lg text-white">Jacobo Restrepo</h3>
+        <p class="text-sm mb-4">CTO</p>
+        <p>"Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."</p>
+      </article>
+
+      <article id="testimonial-3"
+        class="snap-start shrink-0 w-[85%] md:w-[45%] lg:w-[32%] bg-tarjeta text-gray-300 p-8 rounded-3xl">
+        <h3 class="font-bold text-lg text-white">Mariana Quintero</h3>
+        <p class="text-sm mb-4">Líder de producto</p>
+        <p>"Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."</p>
+      </article>
+
+    </div>
+
+textos separados solucion sugerida por la IA
+
+
+    <!-- Columna 1: todo el texto junto -->
+    <div>
+      <span class="text-acento font-semibold uppercase tracking-widest">
+        Nosotros
+      </span>
+
+      <h2 class="text-4xl font-bold mt-4 mb-6">
+        El mejor lugar para auditar tu software
+      </h2>
+
+      <p class="text-[#8A93A6] leading-relaxed mb-8">
+        Combinamos revisiones humanas y herramientas automáticas
+        para encontrar errores, vulnerabilidades y deuda técnica.
+        Te entregamos un reporte claro, con prioridades y pasos
+        concretos para corregir.
+      </p>
+
+      <a href="#services"
+         class="inline-block bg-[#D6F98A] text-[#0D121C] hover:bg-[#8A93A6] font-bold px-6 py-3 rounded-lg transition duration-300">
+        Conoce más →
+      </a>
+    </div>
+
+    <!-- Columna 2: imagen -->
+    <img
+      src="assets/Img/programador.png"
+      alt="Persona programando"
+      class="w-full h-[400px] object-cover rounded-2xl">
+
+ 
+
+
+  
 
 
 
